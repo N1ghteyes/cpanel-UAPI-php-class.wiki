@@ -1,3 +1,3 @@
-Welcome to the cpanel-UAPI-php-class wiki!
+Welcome to the cpanel UAPI PHP class wiki!
 
-Find examples and documentation here, comming soon!
+Documentation will be added in due course, in the mean time for an example see Readme.md
